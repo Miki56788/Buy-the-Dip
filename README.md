@@ -8,7 +8,7 @@
 When a stock falls 10 % or more below its 3-month high ("a dip"), will it rise by at least 5 % within the next
 20 trading days? We check whether a model can choose dips that recover more often than simply buying every dip.
 
-**Main result (test year 2025):** dips recommended by the model recovered in **39.4 %** of cases vs **34.2 %** for all dips
+**Main result (test year 2025):** dips recommended by the model recovered in **39.6 %** of cases vs **34.3 %** for all dips
 (average 20-day return +2.9 % vs +1.9 %); final model — logistic regression, test ROC-AUC 0.615.
 
 ## Dataset (collected by the team from open sources)
@@ -19,7 +19,7 @@ When a stock falls 10 % or more below its 3-month high ("a dip"), will it rise b
 | FRED | VIX, 10-year Treasury yield | https://fred.stlouisfed.org |
 
 **Published dataset:** https://www.kaggle.com/datasets/miki67/s-and-p-500-daily-prices-2020-2025
-196,243 dip records from 483 companies, 15 features, binary target `recovered`.
+197,105 dip records from 484 companies, 15 features, binary target `recovered`.
 
 ## Setup
 ```bash
@@ -48,7 +48,7 @@ Run the notebooks from the `notebooks/` folder, top to bottom, in this order:
 │   └── 03_modeling.ipynb
 ├── data/                   # created by notebook 01 (raw files are also on Kaggle)
 ├── report/
-│   └── Buy_the_Dip_Report.docx
+│   └── Buy_the_Dip_Report.pdf
 └── slides/
     ├── Buy_the_Dip_Presentation.pptx
     └── Presentation_Speech.docx
